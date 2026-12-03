@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/colony-field/>
+
 # Colony Field
 
 The sprawl of a lost colony: habitats, streets, dead fields, silos, a landing pad and a cemetery. Colony

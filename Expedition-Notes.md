@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/expedition-notes/>
+
 # Expedition Notes (progression and quests)
 
 NeroRuins reports what explorers do through **Neroland Core** progression signals, and ships a quest

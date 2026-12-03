@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/expedition-tools/>
+
 # Expedition tools
 
 ## Expedition Map

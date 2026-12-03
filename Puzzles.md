@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/puzzles/>
+
 # Puzzles
 
 Every vault worth having sits behind a puzzle. Each puzzle can be solved from what is in the room, and its

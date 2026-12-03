@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/privacy/>
+
 # Privacy
 
 NeroRuins keeps only what its features need, keeps it in the world save, and lets every player export and

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/nerolink/>
+
 # NeroLink
 
 When a server runs the **NeroLink** bridge mod, the NeroLink companion app can show your NeroRuins progress away

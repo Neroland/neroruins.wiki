@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/data-shards/>
+
 # Data shards and the archive
 
 The story of NeroRuins is told in data logs: nine chapters, six logs each, placed through the ruins in

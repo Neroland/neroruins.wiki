@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/crash-site/>
+
 # Crash Site
 
 Wrecked Survey ships, half-buried where they came down, with debris scattered around them.

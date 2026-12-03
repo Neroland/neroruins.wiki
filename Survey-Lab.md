@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/survey-lab/>
+
 # Survey Lab
 
 A Survey research complex that goes **down**: a small building on the surface over a ladder shaft and

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/guardians/>
+
 # Guardians
 
 Before every puzzle gate there is a guardian zone. You cannot reach the gate without passing through it.

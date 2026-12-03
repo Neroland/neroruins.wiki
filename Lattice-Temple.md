@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/lattice-temple/>
+
 # Lattice Temple
 
 The precincts of the Architects, built from Latticework, Lattice Floor and Glyph Stone and lit by

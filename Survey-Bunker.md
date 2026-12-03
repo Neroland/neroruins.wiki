@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/survey-bunker/>
+
 # Survey Bunker
 
 A hatch-and-ladder shelter left by the Halcyon Survey: a ladder shaft down to a hub chamber, a few

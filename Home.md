@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroruins/>
+
 # NeroRuins Wiki
 
 **NeroRuins** fills the Neroland worlds with ruins: abandoned Survey bunkers, labs and colonies, a broken
